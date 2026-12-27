@@ -84,7 +84,7 @@ ul{padding-left:1.2em}li{margin:.3em 0}
 .eqs>div{flex:1 1 220px;background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--burg);border-radius:10px;padding:10px 16px;font-size:21px;font-family:"Times New Roman",Prompt,serif;box-shadow:var(--shadow)}
 .eqs>div i{font-style:italic}
 .eqs small{display:block;font:300 13px Prompt,sans-serif;color:var(--muted)}
-.eqs.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.eqs.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
 .eqs.stack small{display:inline;margin-left:8px}
 .cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:12px 0}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
@@ -193,7 +193,7 @@ svg text.t-s{font-size:12px;fill:var(--muted)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .chips button{border:1.5px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:20px;padding:2px 12px;cursor:pointer}
 .chips button.on{background:var(--gold);border-color:var(--gold);color:#2a1c00;font-weight:600}
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin-top:12px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:14px;margin-top:12px}
 .calc p{margin:.3em 0;animation:in .4s both}
 .guess{display:flex;gap:6px;align-items:center;margin:8px 0;flex-wrap:wrap}
 .guess input{width:92px;border:1.5px solid var(--line);border-radius:9px;padding:5px 9px;background:var(--panel);color:var(--ink)}
@@ -316,6 +316,9 @@ body.teach .tabs button,body.teach .steplist button{font-size:16px}
 </style>
 </head>
 <body>
+<style>#sumbox .scroll{overflow-x:auto}#prp-back{margin:52px 0 -52px}@media(min-width:1000px){#prp-back{padding-left:284px!important}}</style>
+<div id="prp-back" style="position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:4px 22px;padding:9px 20px;background:#0b1e39;color:#fff;font:15px/1.6 'Noto Sans Thai','Leelawadee UI',Tahoma,sans-serif;text-align:left"><a href="https://ppaoleng.github.io/index.html" style="color:#f4d495;text-decoration:underline;text-underline-offset:3px;font-weight:600">← เว็บหลัก</a><a href="https://ppaoleng.github.io/course-analysis-2.html" style="color:#f4d495;text-decoration:underline;text-underline-offset:3px;font-weight:600">วิชาวิเคราะห์โครงสร้าง 2</a></div>
+<script>if(self!==top)document.getElementById("prp-back").style.display="none"</script>
 <div id="top">
   <button id="tocBtn" type="button" aria-label="เปิดสารบัญ" aria-expanded="false">☰</button>
   <div class="brand">PIYARAT ENGINEERING LAB<small>Learn · Explore · Understand</small></div>
